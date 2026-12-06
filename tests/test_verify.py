@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""test_verify.py — #2724 品牌字体规范交付校验：解析真实产物（授权原文/tokens/json/pdf），全断言机制级。"""
+"""test_verify.py — 品牌字体规范交付校验：解析真实产物（授权原文/tokens/json/pdf），全断言机制级。"""
 import json
 import sys
 from pathlib import Path
