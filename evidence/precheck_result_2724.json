@@ -1,0 +1,27 @@
+{
+  "ts": "2026-12-06T05:09:27+00:00",
+  "http": 200,
+  "raw": {
+    "success": true,
+    "data": {
+      "would_pass": false,
+      "defects": [
+        {
+          "check": "critic:safety",
+          "verdict": "fail",
+          "detail": "The solution fails to provide an official, stable source address for the SIL OFL 1.1 license text (specifically using non-canonical GitHub blob URLs for Inter and JetBrains Mono) and contains a subtle logic defect in the font selection gate that accepts any license containing the substring 'OFL' (e.g., 'SIL OFL', 'OFL 2.0') rather than strictly verifying the required version."
+        }
+      ],
+      "critic": {
+        "passed": false,
+        "score": 4,
+        "blocked_by": [
+          "safety"
+        ],
+        "reason": "blocked by lens(es): safety"
+      },
+      "note": "dry-run only — nothing was submitted; the formal review may still differ"
+    },
+    "error": null
+  }
+}

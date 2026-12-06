@@ -49,6 +49,12 @@ FAMILY_MAP = {
     "mono": "\"JetBrains Mono\", Consolas, Menlo, monospace",
 }
 
+# Figma 文字样式的 fontFamily 只接受单一字体族名（回退由 Figma 文本节点 fallback 处理）
+FAMILY_MAP_BASE = {
+    "ui": "Inter",
+    "mono": "JetBrains Mono",
+}
+
 # ---------- 混排规则（7 条 ≥5，每条正误对照） ----------
 MIXED_RULES = [
     {"id": "M1", "rule": "中文与西文之间加空格",

@@ -1,0 +1,16 @@
+<div style="font:12px sans-serif;padding:10px;width:340px">
+<b>Brand Typography Builder</b>
+<div id="log" style="white-space:pre-wrap;max-height:200px;overflow:auto;background:#f5f5f5;padding:6px;margin-top:6px"></div>
+<button id="cp" style="margin-top:6px">Copy report</button>
+</div>
+<script>
+document.getElementById('cp').onclick = () => navigator.clipboard.writeText(document.getElementById('log').innerText);
+onmessage = (e) => {
+  const m = e.data.pluginMessage;
+  if (!m) return;
+  const el = document.getElementById('log');
+  if (m.type === 'log') el.textContent += m.msg + '\n';
+  if (m.type === 'done') { el.textContent += 'DONE\n'; document.getElementById('cp').style.display = 'inline'; }
+  if (m.type === 'fail') el.textContent += 'FAIL: ' + m.msg + '\n';
+};
+</script>

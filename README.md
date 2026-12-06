@@ -10,7 +10,9 @@
 | `fonts/fonts.json`、`fonts/sources.md` | 授权元数据（commercial_use / web_embed / software_embed）与官方来源地址 |
 | `tokens/fallback_stacks.json` | 三套系统回退字体栈（Windows / macOS / 移动端） |
 | `tables/type_scale.md` `.csv` `.json` | 字号阶梯表：10 级，px + pt 双套，每级用途/行高（倍数与像素）/字重 |
-| `tokens/text_styles.tokens.json` | 18 个文字样式（Tokens Studio / W3C design tokens 格式，可导入 Figma） |
+| `tokens/text_styles.tokens.json` | 18 个文字样式的机器可读正源（Tokens Studio / W3C design tokens 格式） |
+| `Brand Typography Spec.fig` | **真实 Figma 文件**（Figma Desktop 直接打开）：页面「07 字体」+ 18 个原生文字样式（text/类别/字号 命名）+ 字号阶梯/混排正误/回退栈/排版禁忌四个示例帧 + Build Report 页 |
+| `verification/` | .fig 校验记录（fig_check.json）+ 插件运行报告截图（FINAL done, errors=0 逐字）+ 文件缩略图 |
 | `tables/text_styles.md` | 样式清单（命名约定 text/类别/字号）与 Figma 导入指引 |
 | `pages/mixed_rules.md` `.json` | 混排规则正误对照（7 条，每条含正例/错例/说明） |
 | `pages/typography_taboos.md` | 排版禁忌（拉伸字体、中文斜体、低于最小字号、大段反白小字） |
@@ -38,7 +40,8 @@ pytest -v              # 验收校验（解析真实交付文件，全断言）
 
 ## Figma 对接点
 
-- 文字样式正源为 tokens/text_styles.tokens.json；导入步骤见 tables/text_styles.md（页面命名「07 字体」，样式按 text/类别/字号 写入）。
+- **真实 Figma 交付**：Brand Typography Spec.fig 由 fig_build 开发插件在 Figma Desktop 内运行生成（插件源码 tools 同源 gen_figma_plugin.py，数据内嵌自 typography_spec.py）；插件运行报告逐字见 verification/figma_build_report_screenshot.png（FINAL done, errors=0）与 Build Report 页。
+- **机器可读正源**：tokens/text_styles.tokens.json 与 .fig 内 18 个样式一一对应；Figma 侧修改样式时同步回写 tokens，避免漂移（DRIFT）。
 - 字体文件需先安装 Inter / Source Han Sans SC / JetBrains Mono（官方下载地址见 fonts/sources.md）。
 
 ## 验证说明

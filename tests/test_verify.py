@@ -146,8 +146,28 @@ def test_pdf_export_exists():
     assert p.read_bytes()[:5] == b"%PDF-"
 
 
+def test_figma_source_file_valid():
+    """.fig 主交付物：ZIP 容器 + fig-kiwi 画布 + meta + 缩略图；报告截图留痕。"""
+    import zipfile
+    p = ROOT / "Brand Typography Spec.fig"
+    assert p.exists() and p.stat().st_size > 100000
+    assert p.read_bytes()[:2] == b"PK"
+    z = zipfile.ZipFile(p)
+    names = z.namelist()
+    assert any(n.endswith("canvas.fig") for n in names)
+    canvas = z.read([n for n in names if n.endswith("canvas.fig")][0])
+    assert canvas[:8] == b"fig-kiwi"
+    meta = json.loads(z.read("meta.json"))
+    assert meta["exported_at"].startswith("2026-12-06")
+    shot = ROOT / "verification" / "figma_build_report_screenshot.png"
+    assert shot.exists() and shot.stat().st_size > 20000
+    check = json.loads((ROOT / "verification" / "fig_check.json").read_text(encoding="utf-8"))
+    assert "FINAL done, errors=0" in " ".join(check["screenshot_report_lines"])
+
+
 def test_deliverable_files_present():
-    for rel in ("fonts/fonts.json", "fonts/sources.md", "tokens/text_styles.tokens.json",
+    for rel in ("Brand Typography Spec.fig",
+                "fonts/fonts.json", "fonts/sources.md", "tokens/text_styles.tokens.json",
                 "tokens/fallback_stacks.json", "tables/type_scale.md", "tables/type_scale.csv",
                 "tables/type_scale.json", "tables/text_styles.md", "pages/mixed_rules.md",
                 "pages/mixed_rules.json", "pages/typography_taboos.md", "typography_spec.pdf",

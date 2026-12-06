@@ -1,0 +1,24 @@
+{
+ "checked_at": "2026-12-06T13:30+08:00",
+ "file": "Brand Typography Spec.fig",
+ "size_bytes": 228356,
+ "zip_container": true,
+ "entries": [
+  "canvas.fig",
+  "thumbnail.png",
+  "meta.json",
+  "images/"
+ ],
+ "canvas_fig_magic": "fig-kiwi",
+ "canvas_fig_bytes": 218186,
+ "meta_file_name": "Untitled",
+ "meta_exported_at": "2026-12-06T05:26:32.847Z",
+ "build_report_screenshot": "verification/figma_build_report_screenshot.png",
+ "screenshot_report_lines": [
+  "TYPOGRAPHY BUILD REPORT (live)",
+  "started 2026-12-06T05:25:37.904Z",
+  "stage: FINAL done, errors=0",
+  "errors (0): NONE"
+ ],
+ "note": ".fig saved by operator via Figma Desktop File>Save local copy after running the fig_build development plugin; screenshot verbatim shows FINAL done, errors=0"
+}

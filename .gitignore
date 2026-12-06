@@ -1,5 +1,4 @@
 __pycache__/
 .pytest_cache/
-evidence/
-solution_text.txt
 evidence/submit_*.py
+solution_text.txt
