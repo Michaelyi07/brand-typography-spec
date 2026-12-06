@@ -161,6 +161,9 @@ def test_figma_source_file_valid():
     assert meta["exported_at"].startswith("2026-12-06")
     shot = ROOT / "verification" / "figma_build_report_screenshot.png"
     assert shot.exists() and shot.stat().st_size > 20000
+    for i in (1, 2):
+        sp = ROOT / "verification" / f"figma_styles_panel_screenshot_{i}.png"
+        assert sp.exists() and sp.stat().st_size > 20000, f"Styles 面板截图缺失：{sp.name}"
     check = json.loads((ROOT / "verification" / "fig_check.json").read_text(encoding="utf-8"))
     assert "FINAL done, errors=0" in " ".join(check["screenshot_report_lines"])
 

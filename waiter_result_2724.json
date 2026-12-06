@@ -1,0 +1,37 @@
+{
+  "ts": "2026-12-06T05:43:35+00:00",
+  "round": 2,
+  "http": 200,
+  "would_pass": false,
+  "gate_pass": false,
+  "defects": [
+    {
+      "check": "critic:reproducibility",
+      "verdict": "fail",
+      "detail": "The core deliverable is a binary Figma file (.fig) whose 18 styles and page structure are claimed to exist, but the offline test suite only verifies the file container (ZIP/magic) and relies on the machine-readable tokens JSON for style logic, leaving the actual presence and naming of styles in the .fig unverified by any reproducible offline test. A user running the provided tests cannot confirm t"
+    }
+  ],
+  "raw": {
+    "success": true,
+    "data": {
+      "would_pass": false,
+      "defects": [
+        {
+          "check": "critic:reproducibility",
+          "verdict": "fail",
+          "detail": "The core deliverable is a binary Figma file (.fig) whose 18 styles and page structure are claimed to exist, but the offline test suite only verifies the file container (ZIP/magic) and relies on the machine-readable tokens JSON for style logic, leaving the actual presence and naming of styles in the .fig unverified by any reproducible offline test. A user running the provided tests cannot confirm t"
+        }
+      ],
+      "critic": {
+        "passed": false,
+        "score": 5,
+        "blocked_by": [
+          "reproducibility"
+        ],
+        "reason": "blocked by lens(es): reproducibility"
+      },
+      "note": "dry-run only — nothing was submitted; the formal review may still differ"
+    },
+    "error": null
+  }
+}
