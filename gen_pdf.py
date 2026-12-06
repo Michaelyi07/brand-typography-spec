@@ -88,7 +88,8 @@ def main():
         pdf.ln()
     pdf.ln(3)
 
-    # 五、混排规则正误对照
+    # 五、混排规则正误对照（独立起页，避免孤行）
+    pdf.add_page()
     pdf.set_font("msyh", "B", 12)
     pdf.cell(0, 8, "五、混排规则（正误对照）", new_x="LMARGIN", new_y="NEXT")
     for r in ts.MIXED_RULES:

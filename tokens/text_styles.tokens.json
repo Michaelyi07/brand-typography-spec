@@ -14,200 +14,200 @@
   "text/caption/12": {
    "type": "typography",
    "value": {
-    "fontFamily": "sans",
+    "fontFamily": "{fontFamily.sans}",
     "fontWeight": 400,
     "fontSize": "12px",
     "lineHeight": "18px",
     "letterSpacing": "0"
    },
-   "description": "weight=Regular; Figma name: text/caption/12"
+   "description": "weight=Regular; resolved fontFamily: Inter, \"Source Han Sans SC\", sans-serif; Figma name: text/caption/12"
   },
   "text/body/14": {
    "type": "typography",
    "value": {
-    "fontFamily": "sans",
+    "fontFamily": "{fontFamily.sans}",
     "fontWeight": 400,
     "fontSize": "14px",
     "lineHeight": "21px",
     "letterSpacing": "0"
    },
-   "description": "weight=Regular; Figma name: text/body/14"
+   "description": "weight=Regular; resolved fontFamily: Inter, \"Source Han Sans SC\", sans-serif; Figma name: text/body/14"
   },
   "text/body/16": {
    "type": "typography",
    "value": {
-    "fontFamily": "sans",
+    "fontFamily": "{fontFamily.sans}",
     "fontWeight": 400,
     "fontSize": "16px",
     "lineHeight": "24px",
     "letterSpacing": "0"
    },
-   "description": "weight=Regular; Figma name: text/body/16"
+   "description": "weight=Regular; resolved fontFamily: Inter, \"Source Han Sans SC\", sans-serif; Figma name: text/body/16"
   },
   "text/body/18": {
    "type": "typography",
    "value": {
-    "fontFamily": "sans",
+    "fontFamily": "{fontFamily.sans}",
     "fontWeight": 400,
     "fontSize": "18px",
     "lineHeight": "27px",
     "letterSpacing": "0"
    },
-   "description": "weight=Regular; Figma name: text/body/18"
+   "description": "weight=Regular; resolved fontFamily: Inter, \"Source Han Sans SC\", sans-serif; Figma name: text/body/18"
   },
   "text/heading/h4": {
    "type": "typography",
    "value": {
-    "fontFamily": "sans",
+    "fontFamily": "{fontFamily.sans}",
     "fontWeight": 500,
     "fontSize": "20px",
     "lineHeight": "28px",
     "letterSpacing": "0"
    },
-   "description": "weight=Medium; Figma name: text/heading/h4"
+   "description": "weight=Medium; resolved fontFamily: Inter, \"Source Han Sans SC\", sans-serif; Figma name: text/heading/h4"
   },
   "text/heading/h3": {
    "type": "typography",
    "value": {
-    "fontFamily": "sans",
+    "fontFamily": "{fontFamily.sans}",
     "fontWeight": 500,
     "fontSize": "24px",
     "lineHeight": "34px",
     "letterSpacing": "0"
    },
-   "description": "weight=Medium; Figma name: text/heading/h3"
+   "description": "weight=Medium; resolved fontFamily: Inter, \"Source Han Sans SC\", sans-serif; Figma name: text/heading/h3"
   },
   "text/heading/h2": {
    "type": "typography",
    "value": {
-    "fontFamily": "sans",
+    "fontFamily": "{fontFamily.sans}",
     "fontWeight": 500,
     "fontSize": "28px",
     "lineHeight": "36px",
     "letterSpacing": "0"
    },
-   "description": "weight=Medium; Figma name: text/heading/h2"
+   "description": "weight=Medium; resolved fontFamily: Inter, \"Source Han Sans SC\", sans-serif; Figma name: text/heading/h2"
   },
   "text/heading/h1": {
    "type": "typography",
    "value": {
-    "fontFamily": "sans",
+    "fontFamily": "{fontFamily.sans}",
     "fontWeight": 700,
     "fontSize": "32px",
     "lineHeight": "40px",
     "letterSpacing": "0"
    },
-   "description": "weight=Bold; Figma name: text/heading/h1"
+   "description": "weight=Bold; resolved fontFamily: Inter, \"Source Han Sans SC\", sans-serif; Figma name: text/heading/h1"
   },
   "text/number/40": {
    "type": "typography",
    "value": {
-    "fontFamily": "mono",
+    "fontFamily": "{fontFamily.mono}",
     "fontWeight": 700,
     "fontSize": "40px",
     "lineHeight": "48px",
     "letterSpacing": "0"
    },
-   "description": "weight=Bold; Figma name: text/number/40"
+   "description": "weight=Bold; resolved fontFamily: \"JetBrains Mono\", Consolas, Menlo, monospace; Figma name: text/number/40"
   },
   "text/number/48": {
    "type": "typography",
    "value": {
-    "fontFamily": "mono",
+    "fontFamily": "{fontFamily.mono}",
     "fontWeight": 700,
     "fontSize": "48px",
     "lineHeight": "58px",
     "letterSpacing": "0"
    },
-   "description": "weight=Bold; Figma name: text/number/48"
+   "description": "weight=Bold; resolved fontFamily: \"JetBrains Mono\", Consolas, Menlo, monospace; Figma name: text/number/48"
   },
   "text/code/14": {
    "type": "typography",
    "value": {
-    "fontFamily": "mono",
+    "fontFamily": "{fontFamily.mono}",
     "fontWeight": 400,
     "fontSize": "14px",
     "lineHeight": "21px",
     "letterSpacing": "0"
    },
-   "description": "weight=Regular; Figma name: text/code/14"
+   "description": "weight=Regular; resolved fontFamily: \"JetBrains Mono\", Consolas, Menlo, monospace; Figma name: text/code/14"
   },
   "text/code/16": {
    "type": "typography",
    "value": {
-    "fontFamily": "mono",
+    "fontFamily": "{fontFamily.mono}",
     "fontWeight": 400,
     "fontSize": "16px",
     "lineHeight": "24px",
     "letterSpacing": "0"
    },
-   "description": "weight=Regular; Figma name: text/code/16"
+   "description": "weight=Regular; resolved fontFamily: \"JetBrains Mono\", Consolas, Menlo, monospace; Figma name: text/code/16"
   },
   "text/button/14": {
    "type": "typography",
    "value": {
-    "fontFamily": "sans",
+    "fontFamily": "{fontFamily.sans}",
     "fontWeight": 500,
     "fontSize": "14px",
     "lineHeight": "21px",
     "letterSpacing": "0.2px"
    },
-   "description": "weight=Medium; Figma name: text/button/14"
+   "description": "weight=Medium; resolved fontFamily: Inter, \"Source Han Sans SC\", sans-serif; Figma name: text/button/14"
   },
   "text/button/16": {
    "type": "typography",
    "value": {
-    "fontFamily": "sans",
+    "fontFamily": "{fontFamily.sans}",
     "fontWeight": 500,
     "fontSize": "16px",
     "lineHeight": "24px",
     "letterSpacing": "0.2px"
    },
-   "description": "weight=Medium; Figma name: text/button/16"
+   "description": "weight=Medium; resolved fontFamily: Inter, \"Source Han Sans SC\", sans-serif; Figma name: text/button/16"
   },
   "text/link/14": {
    "type": "typography",
    "value": {
-    "fontFamily": "sans",
+    "fontFamily": "{fontFamily.sans}",
     "fontWeight": 500,
     "fontSize": "14px",
     "lineHeight": "21px",
     "letterSpacing": "0"
    },
-   "description": "weight=Medium; Figma name: text/link/14"
+   "description": "weight=Medium; resolved fontFamily: Inter, \"Source Han Sans SC\", sans-serif; Figma name: text/link/14"
   },
   "text/link/16": {
    "type": "typography",
    "value": {
-    "fontFamily": "sans",
+    "fontFamily": "{fontFamily.sans}",
     "fontWeight": 500,
     "fontSize": "16px",
     "lineHeight": "24px",
     "letterSpacing": "0"
    },
-   "description": "weight=Medium; Figma name: text/link/16"
+   "description": "weight=Medium; resolved fontFamily: Inter, \"Source Han Sans SC\", sans-serif; Figma name: text/link/16"
   },
   "text/strong/14": {
    "type": "typography",
    "value": {
-    "fontFamily": "sans",
+    "fontFamily": "{fontFamily.sans}",
     "fontWeight": 500,
     "fontSize": "14px",
     "lineHeight": "21px",
     "letterSpacing": "0"
    },
-   "description": "weight=Medium; Figma name: text/strong/14"
+   "description": "weight=Medium; resolved fontFamily: Inter, \"Source Han Sans SC\", sans-serif; Figma name: text/strong/14"
   },
   "text/strong/16": {
    "type": "typography",
    "value": {
-    "fontFamily": "sans",
+    "fontFamily": "{fontFamily.sans}",
     "fontWeight": 500,
     "fontSize": "16px",
     "lineHeight": "24px",
     "letterSpacing": "0"
    },
-   "description": "weight=Medium; Figma name: text/strong/16"
+   "description": "weight=Medium; resolved fontFamily: Inter, \"Source Han Sans SC\", sans-serif; Figma name: text/strong/16"
   }
  }
 }

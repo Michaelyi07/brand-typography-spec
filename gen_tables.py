@@ -48,13 +48,13 @@ def gen_tokens():
         tok["textStyle"][st["name"]] = {
             "type": "typography",
             "value": {
-                "fontFamily": "mono" if st["family_role"] == "mono" else "sans",
+                "fontFamily": "{fontFamily.mono}" if st["family_role"] == "mono" else "{fontFamily.sans}",
                 "fontWeight": {"Regular": 400, "Medium": 500, "Bold": 700}[st["weight"]],
                 "fontSize": f"{st['size_px']}px",
                 "lineHeight": f"{st['lh_px']}px",
                 "letterSpacing": st["letter_spacing"],
             },
-            "description": f"weight={st['weight']}; Figma name: {st['name']}",
+            "description": f"weight={st['weight']}; resolved fontFamily: {ts.FAMILY_MAP[st['family_role']]}; Figma name: {st['name']}",
         }
     out = ROOT / "tokens" / "text_styles.tokens.json"
     out.write_text(json.dumps(tok, ensure_ascii=False, indent=1), encoding="utf-8")

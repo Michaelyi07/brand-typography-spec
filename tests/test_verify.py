@@ -149,7 +149,7 @@ def test_deliverable_files_present():
 
 
 def test_order_terms_verbatim_in_docs():
-    """E233 术语逐字：订单原词出现在对应文档（07 字体 / 辅助文字 / 大数字 / H1–H4）。"""
+    """术语逐字核对：订单原词出现在对应文档（07 字体 / 辅助文字 / 大数字 / H1–H4）。"""
     assert "07 字体" in (ROOT / "tables" / "text_styles.md").read_text(encoding="utf-8")
     scale_md = (ROOT / "tables" / "type_scale.md").read_text(encoding="utf-8")
     for term in ("辅助文字", "正文", "大数字", "H1", "H4"):
