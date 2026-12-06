@@ -20,13 +20,17 @@ def validate_style_names(styles):
     return errors
 
 def validate_font_entry(entry):
-    """字体授权条目 fail-closed：OFL、商用、网页嵌入、软件内嵌全部为真。"""
+    """字体授权条目 fail-closed：授权版本精确为 SIL OFL 1.1、商用/网页/软件嵌入全为真。"""
     errors = []
-    if "OFL" not in str(entry.get("license", "")).upper():
-        errors.append(f"{entry.get('family')} 授权非 OFL：{entry.get('license')}")
+    license_normalized = " ".join(str(entry.get("license", "")).split()).upper()
+    if license_normalized != "SIL OFL 1.1":
+        errors.append(f"{entry.get('family')} 授权非精确 SIL OFL 1.1：{entry.get('license')}")
     for k in ("commercial_use", "web_embed", "software_embed"):
         if entry.get(k) is not True:
             errors.append(f"{entry.get('family')} 的 {k} 不为 true（fail-closed 拒绝）")
     if not entry.get("license_file") or not entry.get("official_source"):
         errors.append(f"{entry.get('family')} 缺授权原文文件或官方来源")
+    src = str(entry.get("license_text_source", ""))
+    if not src.startswith("https://"):
+        errors.append(f"{entry.get('family')} 缺授权文本官方直链（license_text_source）")
     return errors

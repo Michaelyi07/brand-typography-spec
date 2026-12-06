@@ -33,6 +33,15 @@ def test_fonts_json_all_fields_true_fail_closed():
     assert roles == {"chinese_sans", "western_sans", "mono"}
 
 
+def test_license_version_is_exactly_ofl_1_1_with_canonical_link():
+    """授权版本精确 SIL OFL 1.1（防 OFL 2.0 等版本漂移），且授权文本官方直链存在。"""
+    data = json.loads((ROOT / "fonts" / "fonts.json").read_text(encoding="utf-8"))
+    for f in data["fonts"]:
+        assert " ".join(f["license"].split()).upper() == "SIL OFL 1.1", f
+        assert f["license_text_source"].startswith("https://github.com/"), f
+    assert data["policy"]["license_canonical_source"] == "https://openfontlicense.org/"
+
+
 def test_license_files_match_json_entries():
     data = json.loads((ROOT / "fonts" / "fonts.json").read_text(encoding="utf-8"))
     for f in data["fonts"]:

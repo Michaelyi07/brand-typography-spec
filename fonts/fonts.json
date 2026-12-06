@@ -6,6 +6,7 @@
       "license": "SIL OFL 1.1",
       "license_file": "fonts/licenses/SOURCE_HAN_SANS-License.txt",
       "official_source": "https://github.com/adobe-fonts/source-han-sans",
+      "license_text_source": "https://github.com/adobe-fonts/source-han-sans/blob/release/LICENSE.txt",
       "commercial_use": true,
       "web_embed": true,
       "software_embed": true,
@@ -17,6 +18,7 @@
       "license": "SIL OFL 1.1",
       "license_file": "fonts/licenses/INTER-License.txt",
       "official_source": "https://github.com/rsms/inter",
+      "license_text_source": "https://github.com/rsms/inter/blob/master/LICENSE.txt",
       "commercial_use": true,
       "web_embed": true,
       "software_embed": true,
@@ -28,6 +30,7 @@
       "license": "SIL OFL 1.1",
       "license_file": "fonts/licenses/JETBRAINS_MONO-OFL.txt",
       "official_source": "https://github.com/JetBrains/JetBrainsMono",
+      "license_text_source": "https://github.com/JetBrains/JetBrainsMono/blob/master/OFL.txt",
       "commercial_use": true,
       "web_embed": true,
       "software_embed": true,
@@ -37,6 +40,7 @@
   "policy": {
     "allowed_licenses": ["SIL OFL 1.1", "Apache 2.0 (font subset)", "MIT (font subset)"],
     "forbidden": "授权不明或需付费授权的字体一律不得选用（fail-closed）",
+    "license_canonical_source": "https://openfontlicense.org/",
     "verified_at": "2026-12-06",
     "font_licenses_count": 3
   }
