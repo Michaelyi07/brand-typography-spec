@@ -1,0 +1,24 @@
+{
+  "stacks": [
+    {
+      "platform": "Windows",
+      "stack": "Inter, \"Source Han Sans SC\", \"Microsoft YaHei\", \"Segoe UI\", sans-serif",
+      "note": "西文 Inter 优先（自带 webfont 时直接加载），中文回退微软雅黑"
+    },
+    {
+      "platform": "macOS",
+      "stack": "Inter, \"Source Han Sans SC\", \"PingFang SC\", \"Helvetica Neue\", sans-serif",
+      "note": "中文回退苹方"
+    },
+    {
+      "platform": "Mobile (iOS / Android / HarmonyOS)",
+      "stack": "Inter, \"Source Han Sans SC\", \"PingFang SC\", \"MiSans\", \"HarmonyOS Sans SC\", \"Roboto\", sans-serif",
+      "note": "微信小程序端按宿主系统回退：iOS 落苹方，Android 落 MiSans/HarmonyOS Sans，兜底 Roboto"
+    }
+  ],
+  "rules": [
+    "webfont 已加载时 Inter / Source Han Sans SC 直接生效，回退栈仅在 webfont 加载失败或系统控件内生效",
+    "回退栈中西文在前、中文在后，保证拉丁字符始终由西文字体渲染，中文由黑体渲染",
+    "等宽数字与代码场景固定使用 JetBrains Mono，回退 Consolas (Win) / Menlo (macOS) / monospace"
+  ]
+}

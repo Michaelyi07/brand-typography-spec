@@ -1,0 +1,112 @@
+{
+ "px_to_pt": 0.75,
+ "levels": [
+  {
+   "px": 12,
+   "pt": 9,
+   "usage": "辅助文字",
+   "lh_ratio": 1.5,
+   "lh_px": 18,
+   "weights": [
+    "Regular"
+   ]
+  },
+  {
+   "px": 14,
+   "pt": 10.5,
+   "usage": "次要正文",
+   "lh_ratio": 1.5,
+   "lh_px": 21,
+   "weights": [
+    "Regular",
+    "Medium"
+   ]
+  },
+  {
+   "px": 16,
+   "pt": 12,
+   "usage": "正文",
+   "lh_ratio": 1.5,
+   "lh_px": 24,
+   "weights": [
+    "Regular",
+    "Medium"
+   ]
+  },
+  {
+   "px": 18,
+   "pt": 13.5,
+   "usage": "强调正文",
+   "lh_ratio": 1.5,
+   "lh_px": 27,
+   "weights": [
+    "Regular",
+    "Medium"
+   ]
+  },
+  {
+   "px": 20,
+   "pt": 15,
+   "usage": "标题 H4",
+   "lh_ratio": 1.4,
+   "lh_px": 28,
+   "weights": [
+    "Medium",
+    "Bold"
+   ]
+  },
+  {
+   "px": 24,
+   "pt": 18,
+   "usage": "标题 H3",
+   "lh_ratio": 1.4,
+   "lh_px": 34,
+   "weights": [
+    "Medium",
+    "Bold"
+   ]
+  },
+  {
+   "px": 28,
+   "pt": 21,
+   "usage": "标题 H2",
+   "lh_ratio": 1.3,
+   "lh_px": 36,
+   "weights": [
+    "Medium",
+    "Bold"
+   ]
+  },
+  {
+   "px": 32,
+   "pt": 24,
+   "usage": "标题 H1",
+   "lh_ratio": 1.25,
+   "lh_px": 40,
+   "weights": [
+    "Medium",
+    "Bold"
+   ]
+  },
+  {
+   "px": 40,
+   "pt": 30,
+   "usage": "大数字",
+   "lh_ratio": 1.2,
+   "lh_px": 48,
+   "weights": [
+    "Bold"
+   ]
+  },
+  {
+   "px": 48,
+   "pt": 36,
+   "usage": "大数字（展示位）",
+   "lh_ratio": 1.2,
+   "lh_px": 58,
+   "weights": [
+    "Bold"
+   ]
+  }
+ ]
+}

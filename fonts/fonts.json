@@ -1,0 +1,43 @@
+{
+  "fonts": [
+    {
+      "role": "chinese_sans",
+      "family": "Source Han Sans SC",
+      "license": "SIL OFL 1.1",
+      "license_file": "fonts/licenses/SOURCE_HAN_SANS-License.txt",
+      "official_source": "https://github.com/adobe-fonts/source-han-sans",
+      "commercial_use": true,
+      "web_embed": true,
+      "software_embed": true,
+      "note": "中文黑体；SIL OFL 1.1 允许免费商用、网页嵌入（@font-face）与软件内嵌；保留字体名条款见授权原文"
+    },
+    {
+      "role": "western_sans",
+      "family": "Inter",
+      "license": "SIL OFL 1.1",
+      "license_file": "fonts/licenses/INTER-License.txt",
+      "official_source": "https://github.com/rsms/inter",
+      "commercial_use": true,
+      "web_embed": true,
+      "software_embed": true,
+      "note": "西文无衬线；SIL OFL 1.1；含可变字重，适合界面与正文"
+    },
+    {
+      "role": "mono",
+      "family": "JetBrains Mono",
+      "license": "SIL OFL 1.1",
+      "license_file": "fonts/licenses/JETBRAINS_MONO-OFL.txt",
+      "official_source": "https://github.com/JetBrains/JetBrainsMono",
+      "commercial_use": true,
+      "web_embed": true,
+      "software_embed": true,
+      "note": "数字与代码等宽字体；SIL OFL 1.1；表格数字建议 tabular-nums"
+    }
+  ],
+  "policy": {
+    "allowed_licenses": ["SIL OFL 1.1", "Apache 2.0 (font subset)", "MIT (font subset)"],
+    "forbidden": "授权不明或需付费授权的字体一律不得选用（fail-closed）",
+    "verified_at": "2026-12-06",
+    "font_licenses_count": 3
+  }
+}
